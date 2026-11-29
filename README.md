@@ -2,9 +2,9 @@
 
 *A Training-Free Framework for Numerically Aligned Text-to-Video Generation*
 
-[Interactive project page](https://jason-mar1.github.io/OTC/) · [Project overview](https://jason-mar1.github.io/OTC/overview.html) · [Paper (PDF)](assets/paper/OTC.pdf)
+[Interactive project page](https://mair-lab-hust.github.io/OTC/) · [Project overview](https://mair-lab-hust.github.io/OTC/overview.html) · [Paper (PDF)](assets/paper/OTC.pdf)
 
-[![Four kayaks in a generated white-water scene](assets/videos/kayaks_otc.jpg)](https://jason-mar1.github.io/OTC/)
+[![Four kayaks in a generated white-water scene](assets/videos/kayaks_otc.jpg)](https://mair-lab-hust.github.io/OTC/)
 
 Observe, Think, and Carry (OTC) uses the generator’s own attention to count objects in a draft anchor frame. It edits and recounts individual instances, then uses the anchor to guide video generation with frozen model weights.
 
